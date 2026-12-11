@@ -120,14 +120,7 @@ The login page also has a **Try the demo account** shortcut that fills the form.
 
 Copy `.env.example` to `.env` and set:
 
-```dotenv
-DATABASE_URL=postgresql://USER:PASSWORD@HOST/DATABASE?sslmode=require
-JWT_SECRET=replace-with-a-long-random-string
-PORT=5000
-PG_POOL_MAX=10
-CORS_ORIGIN=
-SMTP_USER=your-address@gmail.com
-SMTP_APP_PASSWORD=your-16-character-app-password
+
 ```
 
 - `DATABASE_URL` — **required**. `channel_binding` is stripped automatically because
